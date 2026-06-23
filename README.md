@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Avinash 👋
 
-<!--
-**PaturiAvinash078/PaturiAvinash078** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Student at Raghu Engineering College
 
-Here are some ideas to get you started:
+💻 Learning:
+- C Programming
+- Python
+- HTML
+- CSS
+- JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Interests:
+- Web Development
+- Software Development
+- AI & Machine Learning
+- Video Editing
+
+🌐 Portfolio:
+https://paturiavinash078.github.io/Portfolio/
+
+📫 Connect:
+LinkedIn: https://www.linkedin.com/in/paturiavinash
